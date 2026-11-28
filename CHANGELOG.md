@@ -1,3 +1,7 @@
+# 1.4.0
+
+- Add support for Python 3.14
+
 # 1.3.3
 
 - Fix dependencies for Python 3.12
